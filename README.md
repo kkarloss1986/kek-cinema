@@ -19,6 +19,8 @@ Domácí multimediální centrum nové generace pro **Android TV / Google TV, An
 | [**`KEK-Cinema-Setup.exe`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-Setup.exe) | **Windows 10 / Windows 11 (64-bit)** | ~26 MB | ⭐ **Plnohodnotný český instalátor** (Start menu, plocha, čistá odinstalace) |
 | [**`KEK-Cinema-Windows.zip`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-Windows.zip) | **Windows 10 / Windows 11 (64-bit — Portable)** | ~34 MB | Přenosná verze bez instalace — stačí rozbalit a spustit `nas_cinema_app.exe` |
 | [**`KEK-Cinema-Samsung-Tizen.wgt`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-Samsung-Tizen.wgt) | **Samsung Smart TV (Tizen OS 4.0+)** | ~0,1 MB | ⭐ **Nativní Tizen aplikace** (AVPlay 4K HDR) — [návod k instalaci](https://github.com/kkarloss1986/kek-cinema/blob/main/tizen-tv/NAVOD_SAMSUNG_TV.md) |
+| [**`KEK-Cinema-Linux-x64.deb`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-Linux-x64.deb) | **Linux (Ubuntu / Debian / Linux Mint / Pop!_OS — x64)** | ~11 MB | ⭐ **Plnohodnotný instalační balíček** (ikona v menu aplikací + automatické závislosti) |
+| [**`KEK-Cinema-Linux-x64.tar.gz`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-Linux-x64.tar.gz) | **Linux (Arch / Fedora / SteamOS / univerzální — x64)** | ~14 MB | Přenosný archiv — stačí rozbalit a spustit `./run-kek-cinema.sh` |
 | [**`KEK-Cinema-IMAX-Dark-8K.png`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-IMAX-Dark-8K.png) / [**`Dim-8K.png`**](https://github.com/kkarloss1986/kek-cinema/releases/download/v3.2.1/KEK-Cinema-IMAX-Dim-8K.png) | **Meta Quest 3 (VR kinosál)** | ~22–27 MB | Fotorealistické 8K 360° IMAX prostředí z Blenderu |
 
 ### 🌐 Přehled podpory operačních systémů
@@ -30,7 +32,8 @@ Domácí multimediální centrum nové generace pro **Android TV / Google TV, An
 | **Windows 10 / 11 (64-bit)** | ✅ Nativní instalátor | Spusť `KEK-Cinema-Setup.exe` (nebo portable `KEK-Cinema-Windows.zip`) |
 | **Samsung Smart TV (Tizen OS)** | ✅ Nativní `.wgt` + Web TV | Nainstaluj `KEK-Cinema-Samsung-Tizen.wgt` ([návod](https://github.com/kkarloss1986/kek-cinema/blob/main/tizen-tv/NAVOD_SAMSUNG_TV.md)) nebo otevři [Web TV](https://tv.kekcinema.workers.dev) |
 | **Meta Quest 3 (Horizon OS)** | ✅ Nativní APK + 8K VR sály | Nainstaluj `KEK-Cinema-Android-arm64.apk` v Theater Mode + volitelně 8K 360° IMAX prostředí |
-| **Linux / macOS / iOS / LG webOS** | 🌐 Web TV (PWA) | Otevři [**`https://tv.kekcinema.workers.dev`**](https://tv.kekcinema.workers.dev) |
+| **Linux (x64)** | ✅ Nativní aplikace | Nainstaluj `sudo apt install ./KEK-Cinema-Linux-x64.deb` (Ubuntu/Debian/Mint) nebo rozbal `KEK-Cinema-Linux-x64.tar.gz` (Arch/Fedora/SteamOS) |
+| **macOS / iOS / LG webOS / Hisense** | 🌐 Web TV (PWA) | Otevři [**`https://tv.kekcinema.workers.dev`**](https://tv.kekcinema.workers.dev) |
 
 ---
 
